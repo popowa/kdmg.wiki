@@ -5,3 +5,7 @@
 * Static image https://openlayers.org/en/latest/examples/static-image.html
 * GeoJSON https://openlayersbook.github.io/ch06-styling-vector-layers/example-03.html
 * Overlay https://openlayers.org/en/latest/examples/overlay.html
+
+試してみたい
+* これも試してみる：Custom Overview Map https://openlayers.org/en/latest/examples/overviewmap-custom.html
+* ヒマがあれば：Custom Animation https://openlayers.org/en/latest/examples/feature-animation.html
