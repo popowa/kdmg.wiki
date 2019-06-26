@@ -7,7 +7,9 @@
 * Overlay https://openlayers.org/en/latest/examples/overlay.html
 * https://openlayers.org/en/latest/apidoc/module-ol_Feature-Feature.html
 * https://openlayers.org/en/latest/examples/icon.html?q=Marker
-
+* https://parceljs.org/
+* https://cloud.google.com/appengine/docs/standard/nodejs/?hl=ja
+* https://docs.npmjs.com/files/package.json#engines
 
 
 試してみたい
