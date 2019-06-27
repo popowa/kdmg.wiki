@@ -1,0 +1,1 @@
+https://docs.bitnami.com/aws/infrastructure/nodejs/configuration/enable-modules/
