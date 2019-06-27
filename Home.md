@@ -10,7 +10,7 @@
 * https://parceljs.org/
 * https://cloud.google.com/appengine/docs/standard/nodejs/?hl=ja
 * https://docs.npmjs.com/files/package.json#engines
-
+* OpenLayersをファイルをS3など静的ファイルで運用する方法 https://openlayers.org/workshop/en/deploying/
 
 試してみたい
 * これも試してみる：Custom Overview Map https://openlayers.org/en/latest/examples/overviewmap-custom.html
